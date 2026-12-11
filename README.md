@@ -14,4 +14,4 @@ Personal Claude Code plugin marketplace.
 ```
 
 ## Plugins
-- **tool-radar** — suggests vetted plugins, skills, MCPs and tools (with use/try/avoid verdicts) when starting or setting up a project.
+- **tool-radar** — suggests vetted plugins, skills, MCPs and tools by project type (core, web, backend/payment, content, AI) and says which install scope to use.
